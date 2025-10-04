@@ -1,0 +1,6 @@
+@DPAEcommerce.API_HostAddress = http://localhost:5224
+
+GET {{DPAEcommerce.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
